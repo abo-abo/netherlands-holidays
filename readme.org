@@ -1,0 +1,23 @@
+#+title: Netherlands Holidays
+
+This package provides official public holidays and special days in the Netherlands.
+
+Public holidays are defined in the [[https://wetten.overheid.nl/BWBR0002448/2010-10-10][Algemene termijnenwet]] (1964):
+
+- Nieuwjaarsdag
+- Goede Vrijdag
+- Tweede Paasdag
+- Tweede Pinksterdag
+- Hemelvaartsdag
+- Koningsdag
+- Bevrijdingsdag
+
+This package also defines special days that are not public holidays:
+
+- Carnaval
+- Moederdag
+- Vaderdag
+- Sinterklaasavond
+
+
+

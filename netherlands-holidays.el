@@ -22,6 +22,9 @@
 
 ;;; Commentary:
 ;;
+;; Public holidays and associated days in the Netherlands.
+;; https://www.government.nl/documents/questions-and-answers/work/public-holidays-in-the-netherlands
+;;
 ;; Replace holidays:
 ;;
 ;; (setq calendar-holidays holiday-netherlands-holidays)
@@ -38,17 +41,26 @@
 
 ;;;###autoload
 (defvar holiday-netherlands-holidays
-  '((holiday-fixed 1 1 "Niewjaar")
+  '((holiday-fixed 1 1 "Nieuwjaarsdag")
+    (holiday-easter-etc -49 "Carnaval")
+    (holiday-easter-etc -48 "Carnaval")
+    (holiday-easter-etc -47 "Carnaval")
     (holiday-easter-etc -2 "Goede Vrijdag")
-    (holiday-easter-etc 0 "Paasdag")
+    (holiday-easter-etc 0 "Eerste Paasdag")
     (holiday-easter-etc 1 "Tweede Paasdag")
-    (holiday-fixed 4 27 "Koningsdag")
+    (holiday-sexp
+     '(if (zerop (calendar-day-of-week (list 4 27 year)))
+          (list 4 26 year)
+        (list 4 27 year))
+     "Koningsdag")
     (holiday-fixed 5 5 "Bevrijdingsdag")
+    (holiday-float 5 0 2 "Moederdag")
+    (holiday-float 6 0 3 "Vaderdag")
     (holiday-easter-etc 39 "Hemelvaartsdag")
-    (holiday-easter-etc 49 "Pinksteren")
+    (holiday-easter-etc 49 "Eerste Pinksterdag")
     (holiday-easter-etc 50 "Tweede Pinksterdag")
     (holiday-fixed 12 5 "Sinterklaasavond")
-    (holiday-fixed 12 25 "Kerstmis")
+    (holiday-fixed 12 25 "Eerste Kerstdag")
     (holiday-fixed 12 26 "Tweede Kerstdag"))
   "Netherlands holidays.")
 
