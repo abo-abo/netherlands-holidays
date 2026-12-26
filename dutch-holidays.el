@@ -1,4 +1,4 @@
-;;; dutch-holidays.el --- Netherlands holidays for calendar  -*- lexical-binding: t; -*-
+;;; dutch-holidays.el --- Netherlands holidays for Emacs calendar  -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2026 Peter Prevos
 
@@ -45,7 +45,7 @@
   (require 'holidays))
 
 ;;;###autoload
-(defcustom dutch-holidays-official
+(defcustom holiday-dutch-official-holidays
   '((holiday-fixed 1 1 "Nieuwjaarsdag")
     (holiday-easter-etc -2 "Goede Vrijdag")
     (holiday-easter-etc 0 "Eerste Paasdag")
@@ -67,7 +67,7 @@
   :group 'holidays)
 
 ;;;###autoload
-(defcustom dutch-holidays-special
+(defcustom holiday-dutch-special-days
   '((holiday-easter-etc -49 "Carnaval")
     (holiday-easter-etc -48 "Carnaval")
     (holiday-easter-etc -47 "Carnaval")
@@ -80,9 +80,9 @@
   :group 'holidays)
 
 ;;;###autoload
-(defcustom dutch-holidays
-  (append dutch-holidays-official
-          dutch-holidays-special)
+(defcustom holiday-dutch-holidays
+  (append holiday-dutch-official-holidays
+          holiday-dutch-special-days)
   "All Dutch holidays and special days."
   :type 'sexp
   :group 'holidays)

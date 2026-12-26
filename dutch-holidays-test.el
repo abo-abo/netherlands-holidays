@@ -21,14 +21,14 @@
 
 (ert-deftest dutch-holidays-variables-defined ()
   "Ensure holiday variables are defined and populated."
-  (should (boundp 'dutch-holidays-official))
-  (should (boundp 'dutch-holidays-special))
-  (should (boundp 'dutch-holidays))
-  (should (> (length dutch-holidays-official) 0))
-  (should (> (length dutch-holidays-special) 0))
-  (should (= (length dutch-holidays)
-             (+ (length dutch-holidays-official)
-                (length dutch-holidays-special)))))
+  (should (boundp 'holiday-dutch-official-holidays))
+  (should (boundp 'holiday-dutch-special-days))
+  (should (boundp 'holiday-dutch-holidays))
+  (should (> (length holiday-dutch-official-holidays) 0))
+  (should (> (length holiday-dutch-special-days) 0))
+  (should (= (length holiday-dutch-holidays)
+             (+ (length holiday-dutch-official-holidays)
+                (length holiday-dutch-special-days)))))
 
 (defun dutch-holidays-test--in-year (year)
   "Return holidays in YEAR as an alist mapping holiday name to ((M D Y) ...)."
